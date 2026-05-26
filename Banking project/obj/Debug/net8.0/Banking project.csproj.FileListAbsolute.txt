@@ -1,0 +1,14 @@
+Z:\C# Acttivity\Banking project\Banking project\Banking project\bin\Debug\net8.0\Banking project.exe
+Z:\C# Acttivity\Banking project\Banking project\Banking project\bin\Debug\net8.0\Banking project.deps.json
+Z:\C# Acttivity\Banking project\Banking project\Banking project\bin\Debug\net8.0\Banking project.runtimeconfig.json
+Z:\C# Acttivity\Banking project\Banking project\Banking project\bin\Debug\net8.0\Banking project.dll
+Z:\C# Acttivity\Banking project\Banking project\Banking project\bin\Debug\net8.0\Banking project.pdb
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.AssemblyInfoInputs.cache
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.AssemblyInfo.cs
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.csproj.CoreCompileInputs.cache
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.dll
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\refint\Banking project.dll
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.pdb
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\Banking project.genruntimeconfig.cache
+Z:\C# Acttivity\Banking project\Banking project\Banking project\obj\Debug\net8.0\ref\Banking project.dll
